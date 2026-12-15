@@ -1,31 +1,24 @@
 ### Hi, I'm Thịnh 👋
 
-AI Automation Engineer in Ho Chi Minh City.
-I design and run AI agents and automation for a multi-market fashion retailer (Vietnam, Thailand, Cambodia, Myanmar, Canada).
+AI Automation & Solutions Engineer in Ho Chi Minh City.
+I build AI agents and automation that run every day for a multi-market fashion retailer (Vietnam, Thailand, Cambodia, Myanmar, Canada), working directly with the teams that use them.
 
-**What I build**
+**Featured**
 
-- **Operations agents on chat apps** (Zalo, LINE, WhatsApp, Telegram): executive briefs, store alerts, shift-schedule and work-plan review, task follow-up.
-- **Merchandising tools**: new-stock allocation, size reorder, inter-store transfer proposals, with a human approval step.
-- **Data plumbing**: POS, e-commerce and ads data synced into one SQL warehouse, so every agent reads the same numbers.
-- **Workflow automation on n8n**: SEO, content, social listening and recruitment pipelines in daily production.
+| Project | What it shows |
+|---|---|
+| [fashion-cs-chatbot](https://github.com/trngthnh369/fashion-cs-chatbot) · [demo replay](https://trngthnh369.github.io/fashion-cs-chatbot/) | Vietnamese customer-care bot where code, not the model, states every price, stock level and policy. LangGraph, Postgres + pgvector, Redis, 3-tier evals, staff takeover. |
+| [issue-to-pr-agent-demo](https://github.com/trngthnh369/issue-to-pr-agent-demo) | Coding agent that takes an issue to a reviewed PR inside an offline Docker sandbox: MCP context, guardrails, budget ledger; a human merges. |
+| [n8nctl](https://github.com/trngthnh369/n8nctl) | `kubectl` for n8n, on npm as `@trngthnh369/n8nctl`: multi-instance profiles, JSON output, typed exit codes, offline workflow validation. |
+| [n8nkit](https://github.com/trngthnh369/n8nkit) | Claude Code plugin for the full n8n cycle (intake, build, review, deploy, test, fix, rollback) behind fail-closed production guards. |
+| [n8n-retail-templates](https://github.com/trngthnh369/n8n-retail-templates) | Three retail workflows that run on demo data without credentials. |
 
 **How I work**
 
-- Agent = prompt + read-only tools: code fetches and renders, the model judges, nothing writes to a business system without a guard.
-- Every agent is tested with a scripted model on real data before the first paid API call.
-- Measure outcomes, not outputs: an agent is done when its proposals are acted on and the result is measured.
+- Code fetches and verifies, the model reasons, a person approves anything that writes to a business system.
+- Every agent is tested with a scripted model on real-shaped data before the first paid call.
+- An agent is done when its output is acted on and the result is measured.
 
-**Open source**
+**Stack:** Python · TypeScript · SQL Server · PostgreSQL · n8n · Anthropic / OpenAI APIs · LangGraph · MCP · Docker · Linux
 
-- [n8nctl](https://github.com/trngthnh369/n8nctl) - `kubectl` for n8n: multi-instance profiles, JSON/jq output, typed exit codes. On npm as `@trngthnh369/n8nctl`.
-- [n8nkit](https://github.com/trngthnh369/n8nkit) - Claude Code plugin for the full n8n cycle: intake, build, review, deploy, test, fix, rollback, with fail-closed production guards.
-- [haravan-cli](https://github.com/trngthnh369/haravan-cli) - agent-first CLI for the Haravan e-commerce API.
-
-**Earlier ML work**
-
-RAG and agent chatbots ([langgraph-agent-chatbot-sales](https://github.com/trngthnh369/langgraph-agent-chatbot-sales), [vietnamese-rag-chatbot](https://github.com/trngthnh369/vietnamese-rag-chatbot)), computer vision ([fashion-detection-app](https://github.com/trngthnh369/fashion-detection-app)) and NLP classifiers, from my IT degree (AI major, model training).
-
-**Stack**
-
-Python · TypeScript · SQL Server · n8n · OpenAI / Anthropic APIs · LangGraph · MCP · Claude Code · Linux cron/systemd
+[LinkedIn](https://www.linkedin.com/in/trngthnh369)
